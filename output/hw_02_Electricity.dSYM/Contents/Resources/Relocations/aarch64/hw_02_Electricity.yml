@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/ahsen/Downloads/CPP_school/output/hw_02_Electricity'
+relocations:     []
+...
